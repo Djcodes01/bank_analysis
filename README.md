@@ -121,6 +121,11 @@ Banking-Data-Analysis-SQL/
 
 **Note:** Some exploratory queries in the SQL script use different column names and transaction-status conventions. Verify the relevant table and column names against your database before executing those sections.
 
+## Screentshots / Demo
+### My SQL 
+![ Bank analysis query insight ](./bank_analysis_query.png)
+![ Project_poster ](./project_poster.png)
+
 
 
 ⭐ If you find this project interesting, feel free to explore the SQL queries and share your feedback!
